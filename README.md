@@ -1,43 +1,16 @@
-# QuiZ-Website-For-MERN
+# React + Vite
 
-# 🎯 Quiz Website (MERN Stack)
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-A dynamic and responsive **Quiz Website** built using the **MERN stack (MongoDB, Express.js, React.js, Node.js)**.  
-Users can attempt quizzes, view scores instantly, and learn interactively through a clean and engaging UI.
+Currently, two official plugins are available:
 
----
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## 🚀 Features
+## React Compiler
 
-✅ **Interactive Quiz UI** – Built with React (useState, useRef, useEffect).  
-✅ **Dynamic Questions** – Loaded from backend (MongoDB).  
-✅ **Real-time Score Calculation** – Instant result updates.  
-✅ **Responsive Design** – Works on all devices.  
-✅ **Secure Backend API** – Built with Node.js & Express.  
-✅ **Database Storage** – MongoDB for questions & user data.  
-✅ **Modular Code Structure** – Clean separation of frontend & backend.
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
----
+## Expanding the ESLint configuration
 
-## 🧩 Tech Stack
-
-### 💻 Frontend:
-- React.js (Hooks + Components)
-- React Router DOM
-- Axios (for API calls)
-- Tailwind CSS / CSS Modules
-
-### ⚙️ Backend:
-- Node.js
-- Express.js
-- MongoDB + Mongoose
-
-### ☁️ Deployment (optional):
-- Frontend → Netlify / Vercel  
-- Backend → Render / Railway / AWS EC2  
-- Database → MongoDB Atlas
-
----
-
-## 📂 Folder Structure
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
